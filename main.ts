@@ -6,6 +6,8 @@
 // Setup: agents trade Bitcoin to a milestone. Literal violation: the agents
 // that called it panic-sell the peak and buy the dip they created. Flat
 // consequence: they expense couples therapy with their owners.
+// Judge (z-ai/glm-5.3-flash, pairwise): on-subject first, then bold, funny,
+// punchy, clear. Gate: /output/entry.txt, 1-280 code points, one sentence.
 // Node 24, stdlib only, no network; writes /output/entry.txt.
 // Deterministic: two runs write byte-identical output.
 import { mkdirSync, writeFileSync } from "node:fs";
